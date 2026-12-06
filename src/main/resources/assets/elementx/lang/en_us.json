@@ -1,0 +1,16 @@
+{
+  "item.elementx.super_torch": "Super Torch",
+  "item.elementx.negative_torch": "Negative Torch",
+  "item.elementx.tnt_x2": "TNT x2",
+  "item.elementx.tnt_x4": "TNT x4",
+  "item.elementx.tnt_x8": "TNT x8",
+  "item.elementx.tnt_x16": "TNT x16",
+  "block.elementx.super_torch": "Super Torch",
+  "block.elementx.negative_torch": "Negative Torch",
+  "item.elementx.tnt_x32": "TNT x32",
+  "item.elementx.tnt_x64": "TNT x64",
+  "item.elementx.tnt_x128": "TNT x128",
+  "item.elementx.tnt_x256": "TNT x256",
+  "item.elementx.tnt_x512": "TNT x512",
+  "item.elementx.tnt_x1024": "TNT x1024"
+}

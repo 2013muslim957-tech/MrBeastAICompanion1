@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "all": "elementx:item/super_torch", "particle": "elementx:item/super_torch" },
+  "elements": [
+    {
+      "from": [6, 0, 6], "to": [10, 10, 10],
+      "faces": {
+        "down":  { "texture": "#all", "uv": [6, 6, 10, 10] },
+        "up":    { "texture": "#all", "uv": [6, 6, 10, 10] },
+        "north": { "texture": "#all", "uv": [6, 6, 10, 16] },
+        "south": { "texture": "#all", "uv": [6, 6, 10, 16] },
+        "west":  { "texture": "#all", "uv": [6, 6, 10, 16] },
+        "east":  { "texture": "#all", "uv": [6, 6, 10, 16] }
+      }
+    }
+  ]
+}

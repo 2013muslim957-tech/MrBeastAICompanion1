@@ -1,0 +1,16 @@
+{
+  "item.elementx.super_torch": "Сверхмощный факел",
+  "item.elementx.negative_torch": "Отрицательный факел",
+  "item.elementx.tnt_x2": "Динамит x2",
+  "item.elementx.tnt_x4": "Динамит x4",
+  "item.elementx.tnt_x8": "Динамит x8",
+  "item.elementx.tnt_x16": "Динамит x16",
+  "block.elementx.super_torch": "Сверхмощный факел",
+  "block.elementx.negative_torch": "Отрицательный факел",
+  "item.elementx.tnt_x32": "Динамит x32",
+  "item.elementx.tnt_x64": "Динамит x64",
+  "item.elementx.tnt_x128": "Динамит x128",
+  "item.elementx.tnt_x256": "Динамит x256",
+  "item.elementx.tnt_x512": "Динамит x512",
+  "item.elementx.tnt_x1024": "Динамит x1024"
+}

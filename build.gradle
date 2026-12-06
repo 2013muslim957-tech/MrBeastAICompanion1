@@ -1,0 +1,73 @@
+plugins {
+    id 'java'
+    id 'idea'
+    id 'eclipse'
+    id 'net.minecraftforge.gradle' version '[7.0.3,8)'
+}
+
+group = 'com.elementx'
+version = '1.0.0'
+
+base {
+    archivesName = 'ElementXSuperpower'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+minecraft {
+    mappings channel: 'official', version: '1.21.11'
+
+    runs {
+        configureEach {
+            workingDir = layout.projectDirectory.dir('run')
+        }
+        client {}
+        server {}
+    }
+}
+
+repositories {
+    minecraft.mavenizer(it)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+    mavenCentral()
+}
+
+dependencies {
+    implementation minecraft.dependency('net.minecraftforge:forge:1.21.11-61.2.5')
+    annotationProcessor 'net.minecraftforge:eventbus-validator:7.0.1'
+}
+
+tasks.named('processResources', ProcessResources) {
+    def replaceProperties = [
+            minecraft_version: '1.21.11',
+            forge_version    : '61.2.5',
+            mod_id           : 'elementx',
+            mod_name         : 'ElementX Superpower',
+            mod_license      : 'MIT',
+            mod_version      : project.version.toString(),
+            mod_authors      : 'ElementX Mod Team',
+            mod_description  : 'Powerful redstone tools and explosive items.'
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/mods.toml']) {
+        expand replaceProperties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    manifest {
+        attributes([
+                'Specification-Title'     : 'elementx',
+                'Specification-Vendor'    : 'ElementX Mod Team',
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.version.toString(),
+                'Implementation-Vendor'   : 'ElementX Mod Team'
+        ])
+    }
+}
